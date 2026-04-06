@@ -1,0 +1,138 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* ALON Brand Colors */
+  --alon-blue: #3A86FF;
+  --alon-blue-light: #EBF3FF;
+  --alon-blue-dark: #1A5FCC;
+  --alon-teal: #48CAE4;
+  --alon-teal-light: #E0F7FC;
+  --alon-teal-dark: #0096B7;
+  --alon-navy: #1A2340;
+  --alon-navy-2: #0D3B6E;
+  
+  /* Semantic Colors */
+  --background: #F4F7FF;
+  --foreground: #1A2340;
+  --card: #FFFFFF;
+  --card-foreground: #1A2340;
+  --popover: #FFFFFF;
+  --popover-foreground: #1A2340;
+  --primary: #3A86FF;
+  --primary-foreground: #FFFFFF;
+  --secondary: #48CAE4;
+  --secondary-foreground: #FFFFFF;
+  --muted: #F4F7FF;
+  --muted-foreground: #5A6A8A;
+  --accent: #48CAE4;
+  --accent-foreground: #FFFFFF;
+  --destructive: #CF1322;
+  --destructive-foreground: #FFFFFF;
+  --border: #DDE6F5;
+  --input: #DDE6F5;
+  --ring: #3A86FF;
+  
+  /* Status Colors */
+  --status-red: #CF1322;
+  --status-red-light: #FFF1F0;
+  --status-orange: #AD6800;
+  --status-orange-light: #FFF7E6;
+  --status-green: #389E0D;
+  --status-green-light: #F6FFED;
+  
+  /* Text Colors */
+  --text-primary: #1A2340;
+  --text-secondary: #5A6A8A;
+  --text-tertiary: #9AAAC0;
+  
+  --radius: 0.75rem;
+  --sidebar: #1A2340;
+  --sidebar-foreground: #FFFFFF;
+  --sidebar-primary: #48CAE4;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: rgba(72, 202, 228, 0.14);
+  --sidebar-accent-foreground: #FFFFFF;
+  --sidebar-border: rgba(255, 255, 255, 0.08);
+  --sidebar-ring: #48CAE4;
+}
+
+.dark {
+  --background: #0D1420;
+  --foreground: #F4F7FF;
+  --card: #1A2340;
+  --card-foreground: #F4F7FF;
+  --popover: #1A2340;
+  --popover-foreground: #F4F7FF;
+  --primary: #3A86FF;
+  --primary-foreground: #FFFFFF;
+  --secondary: #48CAE4;
+  --secondary-foreground: #FFFFFF;
+  --muted: #1A2340;
+  --muted-foreground: #9AAAC0;
+  --accent: #48CAE4;
+  --accent-foreground: #FFFFFF;
+  --destructive: #CF1322;
+  --destructive-foreground: #FFFFFF;
+  --border: #2A3555;
+  --input: #2A3555;
+  --ring: #3A86FF;
+}
+
+@theme inline {
+  --font-sans: var(--font-nunito), 'Nunito', system-ui, sans-serif;
+  --font-heading: var(--font-poppins), 'Poppins', system-ui, sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .font-heading {
+    font-family: var(--font-heading);
+  }
+}
